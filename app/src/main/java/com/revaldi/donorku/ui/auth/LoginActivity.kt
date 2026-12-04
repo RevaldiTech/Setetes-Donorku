@@ -1,0 +1,110 @@
+package com.revaldi.donorku.ui.auth
+
+import android.content.Intent
+import android.os.Bundle
+import android.util.Patterns
+import android.view.View
+import android.widget.Toast
+import androidx.activity.viewModels
+import androidx.appcompat.app.AppCompatActivity
+import com.revaldi.donorku.MainActivity
+import com.revaldi.donorku.R
+import com.revaldi.donorku.databinding.ActivityLoginBinding
+import com.revaldi.donorku.utils.Resource
+import com.revaldi.donorku.viewmodel.AuthViewModel
+
+class LoginActivity : AppCompatActivity() {
+
+    private lateinit var binding: ActivityLoginBinding
+    private val authViewModel: AuthViewModel by viewModels()
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+
+        // Session management check
+        if (authViewModel.isLoggedIn()) {
+            navigateToMain()
+            return
+        }
+
+        binding = ActivityLoginBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+
+        setupListeners()
+    }
+
+    private fun setupListeners() {
+        binding.btnLogin.setOnClickListener {
+            performLogin()
+        }
+
+        binding.btnRegisterNav.setOnClickListener {
+            startActivity(Intent(this, RegisterActivity::class.java))
+        }
+
+        binding.tvGuest.setOnClickListener {
+            navigateToMain()
+        }
+    }
+
+    private fun performLogin() {
+        val email = binding.etEmail.text.toString().trim()
+        val password = binding.etPassword.text.toString().trim()
+
+        if (!validateInput(email, password)) return
+
+        authViewModel.login(email, password).observe(this) { result ->
+            when (result) {
+                is Resource.Loading -> showLoading(true)
+                is Resource.Success -> {
+                    showLoading(false)
+                    Toast.makeText(this, "Login Berhasil! Selamat datang.", Toast.LENGTH_SHORT).show()
+                    navigateToMain()
+                }
+                is Resource.Error -> {
+                    showLoading(false)
+                    Toast.makeText(this, result.message, Toast.LENGTH_LONG).show()
+                }
+            }
+        }
+    }
+
+    private fun validateInput(email: String, password: String): Boolean {
+        var isValid = true
+
+        if (email.isEmpty()) {
+            binding.tilEmail.error = getString(R.string.err_email_invalid)
+            isValid = false
+        } else if (!Patterns.EMAIL_ADDRESS.matcher(email).matches()) {
+            binding.tilEmail.error = getString(R.string.err_email_invalid)
+            isValid = false
+        } else {
+            binding.tilEmail.error = null
+        }
+
+        if (password.isEmpty()) {
+            binding.tilPassword.error = getString(R.string.err_password_kurang)
+            isValid = false
+        } else if (password.length < 6) {
+            binding.tilPassword.error = getString(R.string.err_password_kurang)
+            isValid = false
+        } else {
+            binding.tilPassword.error = null
+        }
+
+        return isValid
+    }
+
+    private fun showLoading(isLoading: Boolean) {
+        binding.progressBar.visibility = if (isLoading) View.VISIBLE else View.GONE
+        binding.btnLogin.isEnabled = !isLoading
+        binding.btnRegisterNav.isEnabled = !isLoading
+    }
+
+    private fun navigateToMain() {
+        val intent = Intent(this, MainActivity::class.java)
+        intent.flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
+        startActivity(intent)
+        finish()
+    }
+}

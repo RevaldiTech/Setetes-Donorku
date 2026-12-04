@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.DonorKu.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="6dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="2dp"
+    app:strokeWidth="0dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Blood Drop Icon -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cvIcon"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            app:cardBackgroundColor="@color/primary_red_light"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="0dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:strokeWidth="0dp">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/ivFotoPendonorRiwayat"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_circle_photo"
+                android:contentDescription="@string/riwayat_donor"
+                android:padding="12dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_blood_drop"
+                app:shapeAppearanceOverlay="@style/DonorKuCircleShape"
+                app:tint="@color/primary_red" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Nama Pendonor -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDeleteRiwayat"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/history_delete_description"
+            android:minHeight="48dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="8dp"
+            android:text="@string/hapus"
+            android:textSize="12sp"
+            app:layout_constraintBottom_toBottomOf="@id/cvIcon"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/cvIcon" />
+
+        <TextView
+            android:id="@+id/tvNamaRiwayat"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:maxLines="2"
+            android:textColor="@color/text_primary"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/btnDeleteRiwayat"
+            app:layout_constraintStart_toEndOf="@id/cvIcon"
+            app:layout_constraintTop_toTopOf="@id/cvIcon"
+            tools:text="Andi Pratama" />
+
+        <!-- Golongan Darah -->
+        <TextView
+            android:id="@+id/tvGolDarahRiwayat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp"
+            app:layout_constraintStart_toStartOf="@id/tvNamaRiwayat"
+            app:layout_constraintTop_toBottomOf="@id/tvNamaRiwayat"
+            tools:text="A+" />
+
+        <!-- Bullet separator -->
+        <TextView
+            android:id="@+id/tvBullet"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:text="@string/bullet_separator"
+            android:textColor="@color/text_muted"
+            android:textSize="13sp"
+            app:layout_constraintBaseline_toBaselineOf="@id/tvGolDarahRiwayat"
+            app:layout_constraintStart_toEndOf="@id/tvGolDarahRiwayat" />
+
+        <!-- Tanggal Donor -->
+        <TextView
+            android:id="@+id/tvTanggalRiwayat"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp"
+            app:layout_constraintBaseline_toBaselineOf="@id/tvBullet"
+            app:layout_constraintEnd_toStartOf="@id/btnDeleteRiwayat"
+            app:layout_constraintStart_toEndOf="@id/tvBullet"
+            tools:text="12 Jan 2025" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

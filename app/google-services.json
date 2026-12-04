@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "122701653945",
+    "project_id": "donorku-6414f",
+    "storage_bucket": "donorku-6414f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:122701653945:android:eface37d03de956eecb868",
+        "android_client_info": {
+          "package_name": "com.revaldi.donorku"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-S5QdbRl4g-QMZdJfTFgc6T1FbbZ_iwY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

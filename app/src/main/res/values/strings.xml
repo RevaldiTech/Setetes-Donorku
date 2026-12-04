@@ -1,0 +1,305 @@
+<resources>
+    <string name="app_name">SETETES</string>
+    <string name="tagline">Satu Tetes, Sejuta Harapan</string>
+    <string name="slogan">Karena Setiap Tetes Darah Berarti</string>
+
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="daftar_akun">Daftar Akun</string>
+    <string name="subtitle_register">Bergabung bersama SETETES</string>
+    <string name="splash_loading">Menyiapkan pengalaman donor yang lebih baik...</string>
+    <string name="onboarding_title_1">Donor Darah Menyelamatkan Nyawa</string>
+    <string name="onboarding_description_1">Satu tindakan sederhana dapat memberi harapan bagi banyak orang.</string>
+    <string name="onboarding_donor_content_description">Ilustrasi seseorang sedang mendonorkan darah</string>
+    <string name="onboarding_title_2">Kelola Data Pendonor</string>
+    <string name="onboarding_description_2">Simpan data pendonor dan temukan informasi yang sudah tersedia di SETETES.</string>
+    <string name="onboarding_title_3">Atur Pengingat Donor</string>
+    <string name="onboarding_description_3">Pilih tanggal dan jam pengingat sesuai kebutuhan Anda.</string>
+    <string name="mulai">Mulai</string>
+    <string name="lanjut">Lanjut</string>
+    <string name="lewati">Lewati</string>
+    <string name="dashboard_subtitle">Semangat untuk peduli sesama!</string>
+    <string name="dashboard_upcoming_title">Jadwal Donor Berikutnya</string>
+    <string name="dashboard_no_events">Belum ada jadwal kegiatan terverifikasi.</string>
+    <string name="dashboard_latest_title">Kegiatan Donor Terbaru</string>
+    <string name="dashboard_no_latest_events">Informasi kegiatan belum tersedia.</string>
+    <string name="dashboard_quick_access">Akses Cepat</string>
+    <string name="dashboard_action_schedule">Jadwal Donor</string>
+    <string name="dashboard_action_stock">Stok Darah</string>
+    <string name="dashboard_action_history">Riwayat</string>
+    <string name="dashboard_action_card">Kartu Digital</string>
+    <string name="dashboard_action_more">Lainnya</string>
+    <string name="dashboard_manage_title">Kelola Data Pendonor</string>
+    <string name="dashboard_manage_description">Lihat data yang Anda simpan atau tambahkan pendonor.</string>
+    <string name="dashboard_view_donors">Lihat Pendonor</string>
+    <string name="dashboard_add_donor">Tambah Pendonor</string>
+    <string name="feature_not_available_title">Belum tersedia</string>
+    <string name="feature_schedule_unavailable">Jadwal kegiatan belum tersedia karena belum ada sumber kegiatan terverifikasi.</string>
+    <string name="feature_stock_unavailable">Informasi stok belum tersedia. SETETES tidak menampilkan angka tanpa sumber resmi.</string>
+    <string name="feature_card_unavailable">Kartu donor digital akan tersedia pada tahap pengembangan berikutnya.</string>
+    <string name="notifications_empty">Belum ada pemberitahuan.</string>
+    <string name="notifications_empty_description">Pengingat dan informasi kegiatan akan tampil di sini jika tersedia.</string>
+    <string name="notifications_settings">Pengaturan Pengingat</string>
+    <string name="reminder_enabled">Aktifkan pengingat</string>
+    <string name="reminder_custom_description">Atur judul, tanggal, dan waktu untuk satu pengingat.</string>
+    <string name="reminder_title">Judul pengingat</string>
+    <string name="reminder_date">Tanggal</string>
+    <string name="reminder_time">Waktu</string>
+    <string name="reminder_choose_date">Pilih tanggal pengingat</string>
+    <string name="reminder_choose_time">Pilih waktu pengingat</string>
+    <string name="reminder_save_custom">Simpan pengingat</string>
+    <string name="reminder_permission_required">Izin notifikasi diperlukan agar pengingat dapat muncul.</string>
+    <string name="reminder_disabled">Pengingat dinonaktifkan.</string>
+    <string name="reminder_login_required">Masuk ke akun SETETES untuk mengatur pengingat.</string>
+    <string name="reminder_enabled_toast">Pengingat diaktifkan. Atur tanggal dan waktunya di bawah.</string>
+    <string name="reminder_selected_date">Tanggal: %1$s</string>
+    <string name="reminder_selected_time">Waktu: %1$s</string>
+    <string name="reminder_choose_date_first">Pilih tanggal terlebih dahulu.</string>
+    <string name="reminder_enable_before_save">Aktifkan pengingat sebelum menyimpan jadwal.</string>
+    <string name="reminder_title_required">Judul pengingat wajib diisi.</string>
+    <string name="reminder_complete_fields">Lengkapi judul, tanggal, dan waktu pengingat.</string>
+    <string name="reminder_time_must_future">Tanggal dan waktu harus berada di masa mendatang.</string>
+    <string name="reminder_saved">Pengingat berhasil dijadwalkan.</string>
+    <string name="reminder_exact_alarm_title">Izin alarm tepat waktu</string>
+    <string name="reminder_exact_alarm_message">Izinkan alarm tepat waktu agar pengingat tiba sesuai jam pilihan. Jika tidak, SETETES memakai waktu fleksibel.</string>
+    <string name="reminder_open_settings">Buka setelan</string>
+    <string name="reminder_continue_flexible">Gunakan waktu fleksibel</string>
+    <string name="lanjut_sebagai_tamu">Lanjut sebagai Tamu</string>
+    <string name="nama_lengkap">Nama Lengkap</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="konfirmasi_password">Konfirmasi Password</string>
+    <string name="daftar">Daftar</string>
+    <string name="sudah_punya_akun">Sudah punya akun? </string>
+    <string name="belum_punya_akun">Belum punya akun? </string>
+
+    <!-- Header & Dashboard -->
+    <string name="greeting_user">Halo, %1$s! 👋</string>
+    <string name="sub_greeting">Terima kasih sudah peduli untuk sesama.</string>
+    <string name="search_hint">Cari nama pendonor...</string>
+    <string name="filter_semua">Semua</string>
+
+    <!-- Navigation -->
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_riwayat">Riwayat</string>
+    <string name="nav_notifikasi">Notifikasi</string>
+    <string name="nav_daftar">Daftar</string>
+    <string name="nav_tambah">Tambah</string>
+    <string name="nav_profil">Profil</string>
+
+    <!-- Form Pendonor -->
+    <string name="tambah_pendonor">Tambah Pendonor</string>
+    <string name="edit_pendonor">Edit Pendonor</string>
+    <string name="tambah_foto">Tambah Foto</string>
+    <string name="golongan_darah">Golongan Darah</string>
+    <string name="rhesus">Rhesus</string>
+    <string name="no_hp">No. HP</string>
+    <string name="kecamatan_gampong">Kecamatan / Gampong</string>
+    <string name="tanggal_donor_terakhir">Tanggal Donor Terakhir</string>
+    <string name="pilih_golongan_darah">Pilih golongan darah</string>
+    <string name="pilih_rhesus">Pilih rhesus</string>
+    <string name="masukkan_nama">Masukkan nama lengkap</string>
+    <string name="masukkan_no_hp">Masukkan nomor HP</string>
+    <string name="masukkan_kecamatan">Masukkan kecamatan</string>
+    <string name="simpan">Simpan</string>
+    <string name="update">Perbarui</string>
+
+    <!-- Detail Pendonor -->
+    <string name="detail_pendonor">Detail Pendonor</string>
+    <string name="status_siap_donor">Siap Donor</string>
+    <string name="status_belum_siap">Belum Siap Donor</string>
+    <string name="telepon">Telepon</string>
+    <string name="whatsapp">WhatsApp</string>
+    <string name="edit">Edit</string>
+    <string name="hapus">Hapus</string>
+
+    <!-- Dialog Hapus -->
+    <string name="title_dialog_hapus">Hapus Data Pendonor</string>
+    <string name="msg_dialog_hapus">Apakah Anda yakin ingin menghapus data pendonor ini?</string>
+    <string name="batal">Batal</string>
+    <string name="ya_hapus">Ya, Hapus</string>
+
+    <!-- Profil -->
+    <string name="riwayat_donor">Riwayat Donor</string>
+    <string name="history_back_description">Kembali ke Beranda</string>
+    <string name="history_delete_description">Hapus riwayat donor</string>
+    <string name="history_delete_title">Hapus riwayat donor?</string>
+    <string name="history_delete_message">Tanggal donor terakhir akan dihapus dari riwayat. Data profil pendonor tetap tersimpan.</string>
+    <string name="history_deleted">Riwayat donor berhasil dihapus.</string>
+    <string name="pengaturan_notifikasi">Pengaturan Notifikasi</string>
+    <string name="atur_pengingat_pribadi">Pilih tanggal dan jam pengingat</string>
+    <string name="atur_jadwal_donor">Pilih tanggal donor untuk pengingat H-1 dan hari H</string>
+
+    <!-- Notification Dialog / Alert -->
+    <string name="pengingat_donor">Pengingat SETETES</string>
+    <string name="msg_pengingat_donor">Anda sudah bisa donor darah lagi! 🩸</string>
+    <string name="ok">OK</string>
+
+    <!-- Riwayat Donor -->
+    <string name="riwayat_kosong">Belum Ada Riwayat Donor</string>
+    <string name="riwayat_kosong_sub">Riwayat donor darah Anda\nakan tampil di sini</string>
+    <string name="bullet_separator">•</string>
+
+    <!-- States -->
+    <string name="pendonor_tidak_ditemukan">Pendonor tidak ditemukan</string>
+    <string name="data_kosong">Belum ada data pendonor</string>
+    <string name="pendonor_seed_sample">Isi 10 Data Contoh</string>
+    <string name="pendonor_seed_sample_confirm">Tambahkan 10 data contoh ke akun ini? Setiap data diberi label DATA CONTOH dan hanya tersimpan pada akun yang sedang login.</string>
+    <string name="pendonor_seed_sample_success">10 data contoh berhasil ditambahkan.</string>
+    <string name="pendonor_seed_sample_already">Data contoh sudah tersedia di akun ini.</string>
+    <string name="pendonor_seed_sample_error">Data contoh gagal ditambahkan: %1$s</string>
+    <string name="pendonor_seed_sample_tag">DATA CONTOH</string>
+    <string name="donor_card_demo_active">DATA CONTOH • Kartu aktif</string>
+    <string name="donor_card_demo_disabled">DATA CONTOH • Kartu dinonaktifkan</string>
+    <string name="loading">Memuat data...</string>
+
+    <!-- Validations -->
+    <string name="err_nama_kosong">Nama lengkap tidak boleh kosong</string>
+    <string name="err_email_invalid">Format email tidak valid</string>
+    <string name="err_password_kurang">Password minimal 6 karakter</string>
+    <string name="err_password_tidak_cocok">Konfirmasi password tidak cocok</string>
+    <string name="err_gol_darah_kosong">Pilih golongan darah</string>
+    <string name="err_rhesus_kosong">Pilih rhesus</string>
+    <string name="err_no_hp_invalid">Nomor HP tidak valid</string>
+    <string name="err_kecamatan_kosong">Kecamatan tidak boleh kosong</string>
+    <string name="err_tanggal_kosong">Pilih tanggal donor terakhir</string>
+
+    <!-- SETETES feature screens -->
+    <string name="features_title">Layanan SETETES</string>
+    <string name="feature_schedule_title">Jadwal Donor</string>
+    <string name="feature_schedule_empty">Belum ada jadwal kegiatan donor yang terverifikasi.</string>
+    <string name="schedule_add">Tambah</string>
+    <string name="schedule_edit">Edit</string>
+    <string name="schedule_delete">Hapus</string>
+    <string name="schedule_delete_confirm">Hapus jadwal pribadi ini? Data jadwal resmi tidak akan berubah.</string>
+    <string name="schedule_deleted">Jadwal berhasil dihapus.</string>
+    <string name="schedule_delete_failed">Jadwal gagal dihapus.</string>
+    <string name="schedule_upcoming">Mendatang</string>
+    <string name="schedule_history">Riwayat</string>
+    <string name="schedule_history_empty">Belum ada riwayat kegiatan donor.</string>
+    <string name="schedule_load_error">Jadwal tidak dapat dimuat. Coba lagi nanti.</string>
+    <string name="schedule_login_required">Masuk dengan akun yang memiliki akses admin untuk mengelola jadwal.</string>
+    <string name="schedule_admin_required">Tambah dan edit jadwal hanya tersedia untuk admin terverifikasi.</string>
+    <string name="schedule_public_edit_blocked">Jadwal resmi tidak dapat diubah. Tambahkan jadwal pribadi untuk akun Anda.</string>
+    <string name="schedule_personal_source">Jadwal pribadi • %1$s</string>
+    <string name="schedule_admin_check_failed">Tidak dapat memverifikasi hak akses admin.</string>
+    <string name="schedule_name">Nama kegiatan</string>
+    <string name="schedule_organizer">Penyelenggara</string>
+    <string name="schedule_location">Nama lokasi</string>
+    <string name="schedule_address">Alamat lokasi</string>
+    <string name="schedule_source">Sumber / tautan resmi</string>
+    <string name="schedule_date">Tanggal (DD-MM-YYYY)</string>
+    <string name="schedule_start_time">Mulai (HH:MM)</string>
+    <string name="schedule_end_time">Selesai (HH:MM)</string>
+    <string name="schedule_form_required">Lengkapi semua data jadwal.</string>
+    <string name="schedule_time_invalid">Jadwal harus di masa mendatang dan waktu selesai setelah waktu mulai.</string>
+    <string name="schedule_saved">Jadwal berhasil disimpan.</string>
+    <string name="schedule_save_failed">Jadwal gagal disimpan. Periksa akses Firestore.</string>
+    <string name="feature_stock_title">Stok Darah</string>
+    <string name="feature_stock_empty">Data stok darah belum tersedia dari sumber resmi.</string>
+    <string name="stock_last_update">Update Terakhir</string>
+    <string name="stock_not_updated">Belum ada pembaruan dari sumber resmi</string>
+    <string name="stock_unavailable">Belum tersedia</string>
+    <string name="stock_unit">Kantong</string>
+    <string name="stock_need_title">Kebutuhan darah</string>
+    <string name="stock_need_empty">Informasi kebutuhan darah belum tersedia dari sumber resmi.</string>
+    <string name="stock_load_error">Data stok belum dapat dimuat.</string>
+    <string name="stock_demand_load_error">Data kebutuhan belum dapat dimuat.</string>
+    <string name="stock_source_unknown">UDD PMI</string>
+    <string name="stock_count">%1$d %2$s</string>
+    <string name="stock_updated_format">Diperbarui: %1$s • %2$s</string>
+    <string name="stock_default_demand">Mendesak: Dibutuhkan 15 kantong darah Golongan O (O+ / O-) dan 10 kantong Golongan B (B+ / B-) untuk pasien rawat inap di RSU Cut Meutia &amp; PMI Lhokseumawe.</string>
+    <string name="stock_location_unknown">Lokasi belum dicantumkan</string>
+    <string name="stock_status_unknown">Status belum dicantumkan</string>
+    <string name="stock_demand_entry">%1$s: %2$d kantong Golongan %3$s • %4$s</string>
+    <string name="registered_donors_title">Pendonor terdaftar di akun ini</string>
+    <string name="registered_donors_loading">Memuat jumlah pendonor…</string>
+    <string name="registered_donors_empty">Belum ada pendonor tersimpan di akun ini.</string>
+    <string name="registered_donors_unavailable">Jumlah pendonor belum dapat dimuat.</string>
+    <string name="registered_donors_login">Masuk untuk melihat pendonor di akun ini.</string>
+    <string name="registered_donors_note">Jumlah profil pendonor tersimpan, bukan jumlah kantong darah yang tersedia.</string>
+    <string name="schedule_delete_permission_denied">Firestore menolak penghapusan. Aturan keamanan harus mengizinkan pemilik menghapus jadwal pribadinya.</string>
+    <string name="feature_registration_title">Pendaftaran Donor</string>
+    <string name="feature_registration_empty">Pendaftaran dibuka setelah jadwal kegiatan terverifikasi tersedia.</string>
+    <string name="feature_admin_title">Panel Admin</string>
+    <string name="feature_admin_blocked">Akses admin memerlukan klaim Firebase yang diterbitkan server dan Firestore Security Rules. Tidak ada akses admin yang diberikan dari nilai lokal aplikasi.</string>
+    <string name="feature_education_title">Edukasi Donor Darah</string>
+    <string name="feature_education_body">Sebelum donor: istirahat cukup, makan teratur, dan minum air. Saat pemeriksaan, sampaikan kondisi kesehatan serta obat yang sedang digunakan.\n\nSetelah donor: ikuti arahan petugas, jaga area bekas tusukan, dan cukupkan cairan.\n\nInformasi ini bersifat edukasi umum. Kelayakan dan saran medis ditentukan petugas kesehatan.</string>
+    <string name="feature_notifications_settings_title">Pengaturan Notifikasi</string>
+    <string name="feature_screening_title">Skrining Kesehatan Awal</string>
+    <string name="feature_screening_disclaimer">Skrining ini hanya membantu mengingatkan kondisi yang perlu disampaikan. Ini bukan penentuan kelayakan donor; keputusan tetap oleh tenaga medis.</string>
+    <string name="feature_screening_q1">Apakah Anda sedang demam atau merasa tidak sehat?</string>
+    <string name="feature_screening_q2">Apakah Anda sedang mengonsumsi obat atau memiliki kondisi kesehatan yang perlu diberitahukan?</string>
+    <string name="feature_screening_yes">Ya</string>
+    <string name="feature_screening_no">Tidak</string>
+    <string name="feature_screening_check">Lihat ringkasan</string>
+    <string name="feature_screening_select_all">Pilih jawaban untuk semua pertanyaan.</string>
+    <string name="feature_screening_result">Sampaikan jawaban ini kepada petugas. Pemeriksaan dan keputusan akhir dilakukan oleh tenaga medis.</string>
+    <string name="feature_code_title">Kode Pendaftaran</string>
+    <string name="feature_card_title">Kartu Donor Digital</string>
+    <string name="feature_code_empty">Belum ada pendaftaran tersimpan untuk akun ini.</string>
+    <string name="feature_card_empty">Belum ada data pendonor tersimpan untuk akun ini.</string>
+    <string name="donor_card_label">Kartu Donor</string>
+    <string name="donor_blood_type">Gol. Darah: %1$s %2$s</string>
+    <string name="donor_number">ID Pendonor: %1$s</string>
+    <string name="donor_barcode_description">Barcode internal kartu donor</string>
+    <string name="donor_card_qr_note">QR hanya berisi ID internal. QR ini bukan bukti kelayakan donor atau token otorisasi petugas.</string>
+    <string name="donor_card_qr_accessible">QR unik berisi ID internal pendonor</string>
+    <string name="donor_card_count">%1$d kartu donor</string>
+    <string name="donor_card_selected_status">%1$d kartu donor • %2$s (%3$s)</string>
+    <string name="donor_last_donation">Donor terakhir: %1$s</string>
+    <string name="donor_last_donation_unknown">Tanggal donor terakhir belum tersedia</string>
+    <string name="donor_card_status_active">Kartu aktif</string>
+    <string name="donor_card_status_disabled">Kartu dinonaktifkan</string>
+    <string name="donor_card_print">Cetak Kartu</string>
+    <string name="donor_card_delete">Hapus Kartu</string>
+    <string name="donor_card_restore">Aktifkan Kartu</string>
+    <string name="donor_card_delete_confirm">Kartu disembunyikan dari akun Anda. Data pendonor tidak dihapus.</string>
+    <string name="donor_card_deleted">Kartu donor telah dihapus.</string>
+    <string name="donor_card_update_failed">Status kartu donor gagal diperbarui.</string>
+    <string name="donor_card_print_unavailable">Kartu belum siap untuk dicetak.</string>
+    <string name="feature_qr_description">QR hanya berisi ID internal. QR ini bukan bukti kelayakan donor atau token otorisasi petugas.</string>
+    <string name="profile_photo">Foto profil</string>
+    <string name="profile_change_photo">Ubah foto</string>
+    <string name="profile_camera">Ambil foto</string>
+    <string name="profile_gallery">Pilih dari galeri</string>
+    <string name="profile_photo_save_failed">Foto profil gagal disimpan.</string>
+    <string name="profile_theme">Mode gelap</string>
+    <string name="profile_about_title">Tentang Aplikasi</string>
+    <string name="profile_about_message">SETETES v1.0\nAplikasi data pendonor darah dan pengingat jadwal donor.\n\nSatu Tetes, Sejuta Harapan.</string>
+    <string name="profile_help_title">Bantuan</string>
+    <string name="profile_help_message">Jika membutuhkan bantuan, hubungi support@donorku.com.</string>
+    <string name="profile_logout_title">Konfirmasi Logout</string>
+    <string name="profile_logout_message">Apakah Anda yakin ingin keluar dari akun ini?</string>
+    <string name="profile_logout">Logout</string>
+    <string name="feature_qr_save">Simpan QR</string>
+    <string name="feature_qr_share">Bagikan QR</string>
+    <string name="feature_qr_saved">QR berhasil disimpan.</string>
+    <string name="feature_qr_save_failed">QR tidak dapat disimpan.</string>
+    <string name="feature_qr_share_failed">QR tidak dapat dibagikan.</string>
+    <string name="feature_data_loading">Memuat data...</string>
+    <string name="feature_back">Kembali</string>
+
+    <!-- Golongan Darah & Rhesus Chips / Cards -->
+    <string name="gol_a">A</string>
+    <string name="gol_b">B</string>
+    <string name="gol_ab">AB</string>
+    <string name="gol_o">O</string>
+    <string name="blood_type_a_pos">A+</string>
+    <string name="blood_type_a_neg">A−</string>
+    <string name="blood_type_b_pos">B+</string>
+    <string name="blood_type_b_neg">B−</string>
+    <string name="blood_type_ab_pos">AB+</string>
+    <string name="blood_type_ab_neg">AB−</string>
+    <string name="blood_type_o_pos">O+</string>
+    <string name="blood_type_o_neg">O−</string>
+
+    <!-- UDD Locations -->
+    <string name="feature_location_title">Lokasi UDD PMI</string>
+    <string name="feature_location_subtitle">Daftar Unit Donor Darah PMI terverifikasi &amp; petunjuk arah Google Maps</string>
+    <string name="location_directions">Petunjuk Arah</string>
+    <string name="location_hours">Jam Operasional: %1$s</string>
+    <string name="location_phone">Telepon: %1$s</string>
+    <string name="location_empty">Belum ada lokasi UDD terdaftar.</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_beranda"
+        android:icon="@drawable/ic_nav_daftar"
+        android:title="@string/nav_beranda" />
+
+    <item
+        android:id="@+id/navigation_riwayat"
+        android:icon="@drawable/ic_history"
+        android:title="@string/nav_riwayat" />
+
+    <item
+        android:id="@+id/navigation_notifikasi"
+        android:icon="@drawable/ic_notification"
+        android:title="@string/nav_notifikasi" />
+
+    <item
+        android:id="@+id/navigation_profil"
+        android:icon="@drawable/ic_nav_profil"
+        android:title="@string/nav_profil" />
+</menu>

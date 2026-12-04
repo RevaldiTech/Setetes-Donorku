@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_beranda">
+
+    <fragment
+        android:id="@+id/navigation_beranda"
+        android:name="com.revaldi.donorku.ui.home.FragmentBeranda"
+        android:label="@string/nav_beranda"
+        tools:layout="@layout/fragment_beranda" />
+
+    <fragment
+        android:id="@+id/navigation_riwayat"
+        android:name="com.revaldi.donorku.ui.riwayat.FragmentRiwayat"
+        android:label="@string/nav_riwayat"
+        tools:layout="@layout/fragment_riwayat" />
+
+    <fragment
+        android:id="@+id/navigation_notifikasi"
+        android:name="com.revaldi.donorku.ui.notification.FragmentNotifikasi"
+        android:label="@string/nav_notifikasi"
+        tools:layout="@layout/fragment_notifikasi" />
+
+    <fragment
+        android:id="@+id/navigation_profil"
+        android:name="com.revaldi.donorku.ui.profile.FragmentProfil"
+        android:label="@string/nav_profil"
+        tools:layout="@layout/fragment_profil" />
+
+    <fragment
+        android:id="@+id/navigation_layanan"
+        android:name="com.revaldi.donorku.ui.features.FeatureHubFragment"
+        android:label="@string/features_title"
+        tools:layout="@layout/fragment_feature_hub" />
+
+    <fragment
+        android:id="@+id/navigation_jadwal"
+        android:name="com.revaldi.donorku.ui.schedule.ScheduleFragment"
+        android:label="@string/feature_schedule_title"
+        tools:layout="@layout/fragment_jadwal" />
+
+    <fragment
+        android:id="@+id/navigation_stok"
+        android:name="com.revaldi.donorku.ui.features.BloodStockFragment"
+        android:label="@string/feature_stock_title"
+        tools:layout="@layout/fragment_stock" />
+
+    <fragment
+        android:id="@+id/navigation_pendaftaran"
+        android:name="com.revaldi.donorku.ui.features.FeatureInfoFragment"
+        android:label="@string/feature_registration_title"
+        tools:layout="@layout/fragment_feature_info" />
+
+    <fragment
+        android:id="@+id/navigation_skrining"
+        android:name="com.revaldi.donorku.ui.features.HealthScreeningFragment"
+        android:label="@string/feature_screening_title"
+        tools:layout="@layout/fragment_screening" />
+
+    <fragment
+        android:id="@+id/navigation_kode_pendaftaran"
+        android:name="com.revaldi.donorku.ui.features.QrIdentityFragment"
+        android:label="@string/feature_code_title"
+        tools:layout="@layout/fragment_qr_identity" />
+
+    <fragment
+        android:id="@+id/navigation_kartu_digital"
+        android:name="com.revaldi.donorku.ui.features.QrIdentityFragment"
+        android:label="@string/feature_card_title"
+        tools:layout="@layout/fragment_qr_identity" />
+
+    <fragment
+        android:id="@+id/navigation_pengaturan_notifikasi"
+        android:name="com.revaldi.donorku.ui.notification.NotificationSettingsFragment"
+        android:label="@string/feature_notifications_settings_title"
+        tools:layout="@layout/fragment_notification_settings" />
+
+    <fragment
+        android:id="@+id/navigation_edukasi"
+        android:name="com.revaldi.donorku.ui.features.FeatureInfoFragment"
+        android:label="@string/feature_education_title"
+        tools:layout="@layout/fragment_feature_info" />
+
+    <fragment
+        android:id="@+id/navigation_admin"
+        android:name="com.revaldi.donorku.ui.features.FeatureInfoFragment"
+        android:label="@string/feature_admin_title"
+        tools:layout="@layout/fragment_feature_info" />
+
+    <fragment
+        android:id="@+id/navigation_lokasi"
+        android:name="com.revaldi.donorku.ui.features.NearbyLocationsFragment"
+        android:label="@string/feature_location_title"
+        tools:layout="@layout/fragment_lokasi" />
+
+    <!-- Keep existing donor management screens accessible from dashboard shortcuts. -->
+    <fragment
+        android:id="@+id/navigation_daftar"
+        android:name="com.revaldi.donorku.ui.pendonor.FragmentDaftar"
+        android:label="@string/nav_daftar"
+        tools:layout="@layout/fragment_daftar" />
+
+    <fragment
+        android:id="@+id/navigation_tambah"
+        android:name="com.revaldi.donorku.ui.pendonor.FragmentTambah"
+        android:label="@string/nav_tambah"
+        tools:layout="@layout/fragment_tambah" />
+
+</navigation>

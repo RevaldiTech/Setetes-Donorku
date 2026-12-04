@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_light">#121212</color>
+    <color name="card_background">#1E1E1E</color>
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#CBD5E1</color>
+    <color name="text_muted">#94A3B8</color>
+    <color name="border_color">#334155</color>
+    <color name="divider_color">#2D3748</color>
+    <color name="primary_red_light">#4B1720</color>
+    <color name="primary_red_soft">#30141A</color>
+    <color name="success_green_light">#12352A</color>
+    <color name="nav_inactive">#9CA3AF</color>
+</resources>
